@@ -1,0 +1,13 @@
+# Python environment (each person creates their own)
+.venv/
+
+# Data (too big for GitHub; download it with the airfrans package)
+data/
+
+# Temporary files created by Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
